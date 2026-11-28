@@ -7,6 +7,9 @@
   "app_open_enabled": true,
   "app_open_ad_unit_id": "ca-app-pub-6658570461438784/3892438030",
 
+  "banner_enabled": true,
+  "banner_ad_unit_id": "ca-app-pub-6658570461438784/9936101622",
+
 
   "interstitial_enabled": true,
   "interstitial_ad_unit_id": "ca-app-pub-6658570461438784/1266274699",
